@@ -1,0 +1,2 @@
+# Nerve-Segmentation-using-Attention-U-Net-and-Efficientnet-Bo-Classification
+Developed a deep learning framework for ultrasound nerve analysis that generates accurate masks from ultrasound images using CLAHE-SRAD preprocessing and Attention U-Net segmentation. ROI extraction supports EfficientNet-B0 classification. Performance evaluated using Dice coefficient and IoU for clinically relevant and reliable analysis.
